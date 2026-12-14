@@ -1,0 +1,721 @@
+{
+  "generated_at": "2026",
+  "duration_s": 6.18,
+  "totals": {
+    "passed": 118,
+    "failed": 0,
+    "skipped": 0,
+    "errors": 0
+  },
+  "tests": [
+    {
+      "module": "test_control",
+      "name": "test_reservation_price_identity",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_total_spread_increases_with_risk_aversion_and_horizon",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_total_spread_positive_and_finite",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_optimal_quotes_are_symmetric_at_zero_inventory",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_optimal_quotes_shift_with_inventory",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_fill_intensity_decreases_with_distance",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_inventory_skew_table_structure",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_hjb_value_function_is_bounded",
+      "outcome": "passed",
+      "duration_ms": 112.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_hjb_policy_positive_and_on_grid",
+      "outcome": "passed",
+      "duration_ms": 119.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_hjb_skews_against_inventory",
+      "outcome": "passed",
+      "duration_ms": 584.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_hjb_compares_to_closed_form",
+      "outcome": "passed",
+      "duration_ms": 331.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_convergence_check_reports_gap",
+      "outcome": "passed",
+      "duration_ms": 1385.0
+    },
+    {
+      "module": "test_control",
+      "name": "test_hjb_rejects_degenerate_grid",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_all_schedules_liquidate",
+      "outcome": "passed",
+      "duration_ms": 2.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_unknown_policy_rejected",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_twap_is_uniform",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_immediate_is_one_bin",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_ac_is_front_loaded",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_ac_faster_with_higher_risk_aversion",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_ac_slower_with_higher_impact",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_simulation_accounting",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_immediate_costs_more_than_twap",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_execution_is_reproducible",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_compare_policies_contract",
+      "outcome": "passed",
+      "duration_ms": 7.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_zero_risk_aversion_matches_twap_shape",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_linear_impact_monotone",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_square_root_impact_concave",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_execution",
+      "name": "test_adverse_selection_sign",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_experiments",
+      "name": "test_mm_summary_shape",
+      "outcome": "passed",
+      "duration_ms": 34.0
+    },
+    {
+      "module": "test_experiments",
+      "name": "test_persist_writes_sqlite",
+      "outcome": "passed",
+      "duration_ms": 10.0
+    },
+    {
+      "module": "test_experiments",
+      "name": "test_runner_constants_point_inside_results",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_experiments",
+      "name": "test_small_market_making_grid_roundtrip",
+      "outcome": "passed",
+      "duration_ms": 126.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_hawkes_params_derived_quantities",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_simulate_is_reproducible",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_simulate_events_sorted_and_in_range",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_simulation_rate_is_reasonable",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_stationarity_enforced",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_estimate_recovers_branching_ballpark",
+      "outcome": "passed",
+      "duration_ms": 521.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_poisson_fit_matches_rate",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_compare_models_structure",
+      "outcome": "passed",
+      "duration_ms": 126.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_hawkes_beats_poisson_on_clustered_path",
+      "outcome": "passed",
+      "duration_ms": 435.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_intensity_series_jumps_up_after_events",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_hawkes",
+      "name": "test_estimate_requires_events",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_price_time_priority_fifo",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_better_price_has_priority",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_partial_fill_and_residual",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_marketable_limit_crosses_and_fills",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_cancel_removes_order",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_cancel_all_mm_only",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_mid_and_spread",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_queue_ahead_is_recorded_in_fill",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_unknown_queue_mode_rejected",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_orderbook",
+      "name": "test_snapshot_structure",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_jsonable_handles_numpy_and_nan",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_save_and_load_json_roundtrip",
+      "outcome": "passed",
+      "duration_ms": 1.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_load_json_missing_returns_default",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_format_helpers",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_year_now_is_year_string",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_market_config_defaults_and_regimes",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_regime_override_is_not_shared_state",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_strategy_config_has_all_names",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_md_table_renders",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_markdown_report_uses_actual_numbers",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_reporting",
+      "name": "test_markdown_is_deterministic",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_var_cvar_ordering",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_var_cvar_empty",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_max_drawdown_is_negative_and_known",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_summarize_risk_keys",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_stress_multipliers_are_valid_and_include_base",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_risk_verdict_rejects_negative",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_risk_verdict_weak_when_ci_includes_zero",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_risk_verdict_unstable_when_all_stress_negative",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_risk_verdict_sensitive_when_some_stress_negative",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_risk_verdict_robust_with_clean_stress",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_summarize_matches_manual",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_summarize_empty",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_paired_difference_detects_shift",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_paired_difference_length_mismatch",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_bootstrap_ci_brackets_mean",
+      "outcome": "passed",
+      "duration_ms": 3.0
+    },
+    {
+      "module": "test_risk_validation",
+      "name": "test_stability_reports_spread",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_market_produces_orders_and_trades",
+      "outcome": "passed",
+      "duration_ms": 8.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_market_is_deterministic_for_same_seed",
+      "outcome": "passed",
+      "duration_ms": 8.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_different_seeds_differ",
+      "outcome": "passed",
+      "duration_ms": 8.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_engine_result_contract",
+      "outcome": "passed",
+      "duration_ms": 10.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_engine_is_reproducible",
+      "outcome": "passed",
+      "duration_ms": 16.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_inventory_limit_respected",
+      "outcome": "passed",
+      "duration_ms": 19.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_curves_have_consistent_lengths",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_quotes_are_inside_book_or_cross_within_tick",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_fills_only_from_market_orders",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_regime_override_changes_volatility",
+      "outcome": "passed",
+      "duration_ms": 8.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_shock_moves_price",
+      "outcome": "passed",
+      "duration_ms": 7.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_unknown_strategy_raises",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_simulator",
+      "name": "test_unknown_market_override_raises",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[fixed]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[inventory]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[avellaneda]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[volatility]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[flow]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[hawkes]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_every_strategy_quotes_around_mid[adaptive]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[fixed]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[inventory]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[avellaneda]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[volatility]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[flow]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[hawkes]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_size_never_exceeds_configured[adaptive]",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_inventory_strategy_skews_down_when_long",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_inventory_strategy_skews_up_when_short",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_fixed_spread_is_independent_of_inventory",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_volatility_strategy_widens_with_volatility",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_avellaneda_widens_with_horizon_and_risk_aversion",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_avellaneda_skews_against_inventory",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_flow_strategy_reacts_to_imbalance",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_hawkes_strategy_widens_when_intensity_high",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_adaptive_shrinks_size_under_stress",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_quotes_are_on_tick_grid",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    },
+    {
+      "module": "test_strategies",
+      "name": "test_unknown_strategy_rejected",
+      "outcome": "passed",
+      "duration_ms": 0.0
+    }
+  ],
+  "returncode": 0
+}

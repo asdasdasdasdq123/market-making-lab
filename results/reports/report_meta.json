@@ -1,0 +1,68 @@
+{
+  "generated_at": "2026",
+  "markdown": "results/reports/research_report.md",
+  "pdf": "results/reports/research_report.pdf",
+  "figures": [
+    {
+      "id": "mm_strategy_pnl",
+      "path": "results/figures/fig_mm_strategy_pnl.png",
+      "title": "Net PnL by market-making strategy",
+      "caption": "Mean simulated net PnL across seven regimes and three seeds; bars are 95% normal-approximation intervals."
+    },
+    {
+      "id": "mm_regime_heatmap",
+      "path": "results/figures/fig_mm_regime_heatmap.png",
+      "title": "Strategy x regime heatmap",
+      "caption": "The ranking is regime-dependent; no strategy is uniformly best."
+    },
+    {
+      "id": "mm_quotes",
+      "path": "results/figures/fig_mm_quotes.png",
+      "title": "Quotes and inventory",
+      "caption": "One representative low-volatility path; the strategy is inventory-aware but does not know future prices."
+    },
+    {
+      "id": "exec_schedules",
+      "path": "results/figures/fig_exec_schedules.png",
+      "title": "Execution schedules",
+      "caption": "Immediate, TWAP, VWAP-style, POV, Almgren-Chriss and a front-loaded adaptive policy."
+    },
+    {
+      "id": "exec_risk_cost",
+      "path": "results/figures/fig_exec_risk_cost.png",
+      "title": "Execution risk-cost frontier",
+      "caption": "Almgren-Chriss and adaptive schedules buy lower cost dispersion with a higher expected impact cost."
+    },
+    {
+      "id": "exec_distribution",
+      "path": "results/figures/fig_exec_distribution.png",
+      "title": "Execution cost distributions",
+      "caption": "Monte Carlo distribution of implementation shortfall."
+    },
+    {
+      "id": "hawkes_intensity",
+      "path": "results/figures/fig_hawkes_intensity.png",
+      "title": "Hawkes intensity",
+      "caption": "Clusters decay with the estimated exponential kernel; the branching ratio is below one."
+    },
+    {
+      "id": "control_policy",
+      "path": "results/figures/fig_control_policy.png",
+      "title": "HJB vs closed-form policy",
+      "caption": "The numerical policy skews against inventory; at zero inventory it is close to the closed form."
+    },
+    {
+      "id": "stress",
+      "path": "results/figures/fig_stress.png",
+      "title": "Adversarial stress scenarios",
+      "caption": "Each scenario changes one market assumption; the verdict is shown in the report."
+    },
+    {
+      "id": "mm_equity",
+      "path": "results/figures/fig_mm_equity.png",
+      "title": "Representative equity path",
+      "caption": "A single path is shown for inspection; inference uses the Monte Carlo distribution, not this path."
+    }
+  ],
+  "n_words": 2226
+}
